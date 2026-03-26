@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de Confidentialité – Jibni Driver</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #fff;
+      color: #1a1a1a;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    header {
+      border-bottom: 1px solid #e5e5e5;
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo {
+      width: 42px; height: 42px;
+      background: #000;
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -1px;
+    }
+
+    .brand h1 { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+    .brand p  { font-size: 12px; color: #666; margin-top: 1px; }
+
+    .layout {
+      display: flex;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 40px;
+      gap: 60px;
+    }
+
+    nav {
+      width: 220px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 32px;
+      align-self: flex-start;
+    }
+
+    nav h3 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #999;
+      margin-bottom: 14px;
+      font-weight: 600;
+    }
+
+    nav a {
+      display: block;
+      font-size: 13.5px;
+      color: #444;
+      text-decoration: none;
+      padding: 5px 0;
+      border-left: 2px solid transparent;
+      padding-left: 12px;
+      transition: all 0.15s;
+    }
+
+    nav a:hover { color: #000; border-left-color: #000; }
+
+    main { flex: 1; min-width: 0; }
+
+    .hero {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .hero h2 { font-size: 32px; font-weight: 800; letter-spacing: -0.8px; margin-bottom: 10px; }
+    .hero .meta { font-size: 13px; color: #888; }
+
+    section { margin-bottom: 44px; }
+
+    h3.section-title {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      margin-bottom: 14px;
+      color: #000;
+    }
+
+    p { margin-bottom: 12px; color: #333; }
+
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    ul li { margin-bottom: 6px; color: #333; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    th {
+      background: #f7f7f7;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 600;
+      border: 1px solid #e5e5e5;
+      color: #111;
+    }
+
+    td {
+      padding: 10px 14px;
+      border: 1px solid #e5e5e5;
+      vertical-align: top;
+      color: #333;
+    }
+
+    tr:nth-child(even) td { background: #fafafa; }
+
+    .badge {
+      display: inline-block;
+      background: #f0f0f0;
+      color: #555;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    .contact-card {
+      background: #f7f7f7;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-top: 12px;
+    }
+
+    .contact-card strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .contact-card a { color: #000; }
+
+    .rights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .right-item {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 14px 16px;
+      border: 1px solid #ececec;
+    }
+
+    .right-item strong { display: block; font-size: 13px; font-weight: 700; margin-bottom: 3px; }
+    .right-item span   { font-size: 13px; color: #555; }
+
+    footer {
+      border-top: 1px solid #e5e5e5;
+      text-align: center;
+      padding: 28px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    @media (max-width: 768px) {
+      .layout { flex-direction: column; padding: 32px 20px; gap: 32px; }
+      nav { position: static; width: 100%; }
+      .rights-grid { grid-template-columns: 1fr; }
+      header { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">JD</div>
+  <div class="brand">
+    <h1>Jibni Driver</h1>
+    <p>Kalas Group</p>
+  </div>
+</header>
+
+<div class="layout">
+
+  <nav>
+    <h3>Sommaire</h3>
+    <a href="#collecte">1. Données collectées</a>
+    <a href="#utilisation">2. Utilisation</a>
+    <a href="#partage">3. Partage</a>
+    <a href="#conservation">4. Conservation</a>
+    <a href="#securite">5. Sécurité</a>
+    <a href="#droits">6. Vos droits</a>
+    <a href="#cookies">7. Cookies &amp; analytiques</a>
+    <a href="#mineurs">8. Mineurs</a>
+    <a href="#modifications">9. Modifications</a>
+    <a href="#contact">10. Contact</a>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <h2>Politique de Confidentialité</h2>
+      <p class="meta">Kalas Group &nbsp;·&nbsp; Dernière mise à jour : 26 mars 2026 &nbsp;·&nbsp; Application Jibni Driver</p>
+      <p style="margin-top:16px;">
+        Kalas Group (« nous », « notre ») attache une grande importance à la protection de vos données personnelles.
+        Cette politique explique quelles données nous collectons dans le cadre de l'application <strong>Jibni Driver</strong>,
+        pourquoi nous les collectons et comment nous les protégeons.
+      </p>
+    </div>
+
+    <!-- 1 -->
+    <section id="collecte">
+      <h3 class="section-title">1. Données collectées</h3>
+      <p>Dans le cadre de votre activité de chauffeur partenaire, nous collectons les catégories de données suivantes :</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Catégorie</th>
+            <th>Données</th>
+            <th>Base légale</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Identification</strong></td>
+            <td>Nom, prénom, adresse e-mail, numéro de téléphone, photo de profil</td>
+            <td><span class="badge">Contrat</span></td>
+          </tr>
+          <tr>
+            <td><strong>Documents officiels</strong></td>
+            <td>Permis de conduire (numéro, date d'expiration, photo)</td>
+            <td><span class="badge">Obligation légale</span></td>
+          </tr>
+          <tr>
+            <td><strong>Véhicule</strong></td>
+            <td>Numéro d'immatriculation, marque, modèle, assurance</td>
+            <td><span class="badge">Contrat</span></td>
+          </tr>
+          <tr>
+            <td><strong>Localisation GPS</strong></td>
+            <td>Position en temps réel pendant les courses actives</td>
+            <td><span class="badge">Intérêt légitime</span></td>
+          </tr>
+          <tr>
+            <td><strong>Données de conduite</strong></td>
+            <td>Vitesse, trajets effectués, durée de conduite, notes passagers</td>
+            <td><span class="badge">Contrat</span></td>
+          </tr>
+          <tr>
+            <td><strong>Données financières</strong></td>
+            <td>Revenus de courses, informations de paiement (via prestataire sécurisé)</td>
+            <td><span class="badge">Contrat</span></td>
+          </tr>
+          <tr>
+            <td><strong>Données techniques</strong></td>
+            <td>Identifiant appareil, système d'exploitation, logs d'application</td>
+            <td><span class="badge">Intérêt légitime</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 2 -->
+    <section id="utilisation">
+      <h3 class="section-title">2. Utilisation des données</h3>
+      <p>Nous utilisons vos données pour :</p>
+      <ul>
+        <li>Gérer votre compte chauffeur et valider votre inscription</li>
+        <li>Vous attribuer des courses et calculer les itinéraires en temps réel</li>
+        <li>Assurer la sécurité des passagers et des chauffeurs</li>
+        <li>Calculer et effectuer vos paiements</li>
+        <li>Améliorer nos algorithmes de mise en relation</li>
+        <li>Respecter nos obligations légales et réglementaires</li>
+        <li>Vous envoyer des communications relatives à votre activité (alertes, mises à jour)</li>
+      </ul>
+    </section>
+
+    <!-- 3 -->
+    <section id="partage">
+      <h3 class="section-title">3. Partage avec des tiers</h3>
+      <p>Nous ne vendons jamais vos données. Nous pouvons les partager dans les cas suivants :</p>
+      <ul>
+        <li><strong>Passagers :</strong> votre prénom, photo et note sont visibles lors d'une mise en relation</li>
+        <li><strong>Prestataires de paiement :</strong> pour traiter vos reversements de manière sécurisée</li>
+        <li><strong>Services d'analyse :</strong> données agrégées et anonymisées pour améliorer l'application</li>
+        <li><strong>Autorités compétentes :</strong> uniquement sur demande légale ou en cas d'obligation réglementaire</li>
+        <li><strong>Assureurs :</strong> en cas d'accident, avec votre consentement ou sur obligation légale</li>
+      </ul>
+    </section>
+
+    <!-- 4 -->
+    <section id="conservation">
+      <h3 class="section-title">4. Conservation des données</h3>
+      <p>
+        Vos données sont conservées aussi longtemps que votre compte est actif. En cas de désactivation ou suppression du compte :
+      </p>
+      <ul>
+        <li>Les données de courses sont conservées <strong>5 ans</strong> (obligation fiscale)</li>
+        <li>Les documents d'identité sont supprimés sous <strong>90 jours</strong> après la fin du partenariat</li>
+        <li>Les données de localisation sont anonymisées après <strong>90 jours</strong></li>
+        <li>Les journaux techniques sont supprimés après <strong>12 mois</strong></li>
+      </ul>
+    </section>
+
+    <!-- 5 -->
+    <section id="securite">
+      <h3 class="section-title">5. Sécurité</h3>
+      <p>
+        Nous mettons en œuvre des mesures techniques et organisationnelles adaptées pour protéger vos données :
+        chiffrement des communications (TLS), stockage sécurisé des documents sensibles, accès restreint aux données
+        par nos équipes, et audits de sécurité réguliers. Malgré ces précautions, aucun système n'est infaillible.
+        En cas de violation de données susceptible de vous affecter, nous vous en informerons dans les délais légaux.
+      </p>
+    </section>
+
+    <!-- 6 -->
+    <section id="droits">
+      <h3 class="section-title">6. Vos droits</h3>
+      <p>Conformément à la réglementation applicable, vous disposez des droits suivants :</p>
+      <div class="rights-grid">
+        <div class="right-item">
+          <strong>Accès</strong>
+          <span>Obtenir une copie de vos données personnelles</span>
+        </div>
+        <div class="right-item">
+          <strong>Rectification</strong>
+          <span>Corriger des informations inexactes ou incomplètes</span>
+        </div>
+        <div class="right-item">
+          <strong>Suppression</strong>
+          <span>Demander l'effacement de vos données (sous conditions)</span>
+        </div>
+        <div class="right-item">
+          <strong>Opposition</strong>
+          <span>S'opposer au traitement dans certains cas</span>
+        </div>
+        <div class="right-item">
+          <strong>Portabilité</strong>
+          <span>Recevoir vos données dans un format structuré</span>
+        </div>
+        <div class="right-item">
+          <strong>Limitation</strong>
+          <span>Demander la restriction du traitement</span>
+        </div>
+        <div class="right-item">
+          <strong>Retrait du consentement</strong>
+          <span>Retirer votre consentement à tout moment</span>
+        </div>
+      </div>
+      <p style="margin-top:14px;">Pour exercer ces droits, contactez-nous à <a href="mailto:kalasgroup13@gmail.com">kalasgroup13@gmail.com</a>. Nous répondrons dans un délai de 30 jours.</p>
+    </section>
+
+    <!-- 7 -->
+    <section id="cookies">
+      <h3 class="section-title">7. Cookies &amp; analytiques</h3>
+      <p>
+        L'application utilise des outils d'analyse (tels que Firebase) pour mesurer les performances et détecter
+        les erreurs techniques. Ces données sont traitées de façon agrégée et ne permettent pas de vous identifier
+        individuellement. Vous pouvez désactiver la collecte analytique dans les paramètres de l'application.
+      </p>
+    </section>
+
+    <!-- 8 -->
+    <section id="mineurs">
+      <h3 class="section-title">8. Mineurs</h3>
+      <p>
+        L'application Jibni Driver est réservée aux personnes majeures (18 ans minimum) titulaires d'un permis de
+        conduire valide. Nous ne collectons pas sciemment de données concernant des mineurs. Si vous estimez qu'un
+        mineur a créé un compte, contactez-nous immédiatement.
+      </p>
+    </section>
+
+    <!-- 9 -->
+    <section id="modifications">
+      <h3 class="section-title">9. Modifications de la politique</h3>
+      <p>
+        Nous nous réservons le droit de mettre à jour cette politique à tout moment. En cas de changement significatif,
+        vous serez notifié via l'application ou par e-mail au moins 15 jours avant l'entrée en vigueur. L'utilisation
+        continue de l'application après notification vaut acceptation de la nouvelle politique.
+      </p>
+    </section>
+
+    <!-- 10 -->
+    <section id="contact">
+      <h3 class="section-title">10. Contact</h3>
+      <p>Pour toute question relative à vos données personnelles :</p>
+      <div class="contact-card">
+        <strong>Kalas Group – Responsable du traitement des données</strong>
+        <p>Application Jibni Driver</p>
+        <p>📧 <a href="mailto:kalasgroup13@gmail.com">kalasgroup13@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  © 2026 Kalas Group · Jibni Driver · Tous droits réservés
+</footer>
+
+</body>
+</html>
